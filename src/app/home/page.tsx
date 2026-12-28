@@ -2,7 +2,7 @@ import { redirect } from "next/navigation";
 import { getCurrentUser } from "@/lib/auth";
 import NavBar from "@/components/NavBar";
 import HomeFeed from "@/components/Home";
- 
+ import AskGrok from "@/components/AskGrok";
 export default async function HomePage() {
   const user = await getCurrentUser();
   if (!user) redirect("/login");
@@ -15,7 +15,7 @@ export default async function HomePage() {
       </main>
       <aside className="hidden lg:block w-[350px] px-5 py-3">
         <div className="bg-gray-50 rounded-2xl p-4">
-          <h3 className="text-lg font-extrabold mb-2">Welcome to your MVP</h3>
+          <AskGrok />
           <p className="text-gray-500 text-sm">
             This column is reserved for trends and who-to-follow suggestions in
             a future iteration.
